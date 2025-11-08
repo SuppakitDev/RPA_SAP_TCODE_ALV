@@ -1,0 +1,70 @@
+[2025-10-28 10:01:01] Connecting to SQL Server: 10.236.35.113/EstimatePlan
+[2025-10-28 10:01:01] Target table: dbo.STOPlan
+[2025-10-28 10:01:01] Columns (92): Assembly Order, Order Group, Parent Order, Order Item, To Plant, Reservation, Reservation Item, Plan Generate Date, Plan Generate Time, Production Month, Line/Shop, Sequence, Model, Model Description, Production Date M, ProductionTime M, Ref Order, Parent, Parent Description, Parent Quantity, Delivered Quantity, Parent Base Unit, Parent MRP Controller, Parent MRP Controller Name, Parent Delivery Type, Parent Usage Date, Parent Usage Time, Material Group, Material Group Description, MRP Controller, MRP Controller Description, Ref. Direction Sheet No., Delivery Type, Delivery Type Descripton, Supplier, Supplier Name, Controller Code, Controller Name, From Plant, Plant Description, From Sloc, Sloc Description, From Storage Bin, Subcontract Vendor, Subcontract Name, Original Requirement Qty., Production Unit of Measure, Qty/Per, Subcontract Qty, Req Deducted Subcon stock, Rounded Req Qty, On-hand Qty., T0 Date, T0 Time, T1 Date, T1 Time, T8 Date, T8 Time, STO Number, STO Item, STO Quantity, STO Unit, Return Item, Return Unit, Return Quantity, From Plant2, From Plant Description, From Storage Location, From Storage Location Description, To Plant2, To Plant Description, To Storage Location, To Storage Location Description, Queue, Queue Running, Update by Confirm Supply STO, New Rounded Requirement Qty, Overall Status, Error Message ID, Error Massage, STO GI Qty, STO Return Qty, Production Lot Qty, STO Created Date, STO Created Time, Created By, Created on (Time Stamp), Program ID, Transaction Code, CreateDatabaseDatetime, ActualQty, ActualDate
+[2025-10-28 10:01:01] Key columns: ['Assembly Order', 'Order Group', 'Parent Order', 'Order Item', 'To Plant', 'Reservation', 'Reservation Item']
+[2025-10-28 10:01:01] Skip-update columns: ['ActualQty', 'ActualDate']
+[2025-10-28 10:01:01] Queue order: 
+[2025-10-28 10:01:16] Queue order: 
+[2025-10-28 10:13:09] Connecting to SQL Server: 10.236.35.113/EstimatePlan
+[2025-10-28 10:13:09] Target table: dbo.STOPlan
+[2025-10-28 10:13:09] Columns (92): Assembly Order, Order Group, Parent Order, Order Item, To Plant, Reservation, Reservation Item, Plan Generate Date, Plan Generate Time, Production Month, Line/Shop, Sequence, Model, Model Description, Production Date M, ProductionTime M, Ref Order, Parent, Parent Description, Parent Quantity, Delivered Quantity, Parent Base Unit, Parent MRP Controller, Parent MRP Controller Name, Parent Delivery Type, Parent Usage Date, Parent Usage Time, Material Group, Material Group Description, MRP Controller, MRP Controller Description, Ref. Direction Sheet No., Delivery Type, Delivery Type Descripton, Supplier, Supplier Name, Controller Code, Controller Name, From Plant, Plant Description, From Sloc, Sloc Description, From Storage Bin, Subcontract Vendor, Subcontract Name, Original Requirement Qty., Production Unit of Measure, Qty/Per, Subcontract Qty, Req Deducted Subcon stock, Rounded Req Qty, On-hand Qty., T0 Date, T0 Time, T1 Date, T1 Time, T8 Date, T8 Time, STO Number, STO Item, STO Quantity, STO Unit, Return Item, Return Unit, Return Quantity, From Plant2, From Plant Description, From Storage Location, From Storage Location Description, To Plant2, To Plant Description, To Storage Location, To Storage Location Description, Queue, Queue Running, Update by Confirm Supply STO, New Rounded Requirement Qty, Overall Status, Error Message ID, Error Massage, STO GI Qty, STO Return Qty, Production Lot Qty, STO Created Date, STO Created Time, Created By, Created on (Time Stamp), Program ID, Transaction Code, CreateDatabaseDatetime, ActualQty, ActualDate
+[2025-10-28 10:13:09] Key columns: ['Assembly Order', 'Order Group', 'Parent Order', 'Order Item', 'To Plant', 'Reservation', 'Reservation Item']
+[2025-10-28 10:13:09] Skip-update columns: ['ActualQty', 'ActualDate']
+[2025-10-28 10:13:09] Queue order: STO_TP2.xlsx, STO_TP3.xlsx, STO_Template01.xlsx, STO_negative_qty.xlsx
+[2025-10-28 10:13:09] Detected new file (waiting for stability): STO_TP2.xlsx
+[2025-10-28 10:13:09] Detected new file (waiting for stability): STO_TP3.xlsx
+[2025-10-28 10:13:09] Detected new file (waiting for stability): STO_Template01.xlsx
+[2025-10-28 10:13:09] Detected new file (waiting for stability): STO_negative_qty.xlsx
+[2025-10-28 10:13:24] Queue order: STO_TP2.xlsx, STO_TP3.xlsx, STO_Template01.xlsx, STO_negative_qty.xlsx
+[2025-10-28 10:13:24] Processing file: STO_TP2.xlsx
+[2025-10-28 10:13:27] UPSERT 8 rows → dbo.STOPlan; archived as STO_TP2_20251028_101327.xlsx
+[2025-10-28 10:13:27] Processing file: STO_TP3.xlsx
+[2025-10-28 10:13:28] UPSERT 9 rows → dbo.STOPlan; archived as STO_TP3_20251028_101328.xlsx
+[2025-10-28 10:13:29] Processing file: STO_Template01.xlsx
+[2025-10-28 10:13:55] UPSERT 21413 rows → dbo.STOPlan; archived as STO_Template01_20251028_101355.xlsx
+[2025-10-28 10:13:55] Processing file: STO_negative_qty.xlsx
+[2025-10-28 10:13:56] UPSERT 2 rows → dbo.STOPlan; archived as STO_negative_qty_20251028_101356.xlsx
+[2025-10-28 10:14:11] Queue order: 
+[2025-10-28 10:14:26] Queue order: 
+[2025-10-28 13:17:38] Connecting to SQL Server: 10.236.35.113/EstimatePlan
+[2025-10-28 13:17:38] Target table: dbo.STOPlan
+[2025-10-28 13:17:38] Columns (92): Assembly Order, Order Group, Parent Order, Order Item, To Plant, Reservation, Reservation Item, Plan Generate Date, Plan Generate Time, Production Month, Line/Shop, Sequence, Model, Model Description, Production Date M, ProductionTime M, Ref Order, Parent, Parent Description, Parent Quantity, Delivered Quantity, Parent Base Unit, Parent MRP Controller, Parent MRP Controller Name, Parent Delivery Type, Parent Usage Date, Parent Usage Time, Material Group, Material Group Description, MRP Controller, MRP Controller Description, Ref. Direction Sheet No., Delivery Type, Delivery Type Descripton, Supplier, Supplier Name, Controller Code, Controller Name, From Plant, Plant Description, From Sloc, Sloc Description, From Storage Bin, Subcontract Vendor, Subcontract Name, Original Requirement Qty., Production Unit of Measure, Qty/Per, Subcontract Qty, Req Deducted Subcon stock, Rounded Req Qty, On-hand Qty., T0 Date, T0 Time, T1 Date, T1 Time, T8 Date, T8 Time, STO Number, STO Item, STO Quantity, STO Unit, Return Item, Return Unit, Return Quantity, From Plant2, From Plant Description, From Storage Location, From Storage Location Description, To Plant2, To Plant Description, To Storage Location, To Storage Location Description, Queue, Queue Running, Update by Confirm Supply STO, New Rounded Requirement Qty, Overall Status, Error Message ID, Error Massage, STO GI Qty, STO Return Qty, Production Lot Qty, STO Created Date, STO Created Time, Created By, Created on (Time Stamp), Program ID, Transaction Code, CreateDatabaseDatetime, ActualQty, ActualDate
+[2025-10-28 13:17:38] Key columns: ['Assembly Order', 'Order Group', 'Parent Order', 'Order Item', 'To Plant', 'Reservation', 'Reservation Item']
+[2025-10-28 13:17:38] Skip-update columns: ['ActualQty', 'ActualDate']
+[2025-10-28 13:18:08] FTP queue: STO_negative_qty.xlsx, STO_negative_qty_file_error.xlsx, STO_Template01.xlsx, STO_TP2.xlsx, STO_TP3.xlsx
+[2025-10-28 13:18:12] Processing file: STO_negative_qty.xlsx
+[2025-10-28 13:18:13] UPSERT 2 rows → dbo.STOPlan; archived as STO_negative_qty_20251028_131813.xlsx
+[2025-10-28 13:18:13] FTP moved to backup: STO_negative_qty_20251028_131813.xlsx
+[2025-10-28 13:18:17] Processing file: STO_negative_qty_file_error.xlsx
+[2025-10-28 13:18:17] Read Excel error: Worksheet named 'Sheet1' not found
+[2025-10-28 13:18:22] FTP moved to error: STO_negative_qty_file_error_20251028_131822.xlsx
+[2025-10-28 13:18:27] Processing file: STO_Template01.xlsx
+[2025-10-28 13:18:47] UPSERT 21413 rows → dbo.STOPlan; archived as STO_Template01_20251028_131847.xlsx
+[2025-10-28 13:18:47] FTP moved to backup: STO_Template01_20251028_131847.xlsx
+[2025-10-28 13:18:51] Processing file: STO_TP2.xlsx
+[2025-10-28 13:18:52] UPSERT 8 rows → dbo.STOPlan; archived as STO_TP2_20251028_131852.xlsx
+[2025-10-28 13:18:52] FTP moved to backup: STO_TP2_20251028_131852.xlsx
+[2025-10-28 13:18:56] Processing file: STO_TP3.xlsx
+[2025-10-28 13:18:56] UPSERT 9 rows → dbo.STOPlan; archived as STO_TP3_20251028_131856.xlsx
+[2025-10-28 13:18:56] FTP moved to backup: STO_TP3_20251028_131856.xlsx
+[2025-10-28 13:24:01] Connecting to SQL Server: 10.236.35.113/EstimatePlan
+[2025-10-28 13:24:01] Target table: dbo.STOPlan
+[2025-10-28 13:24:01] Columns (92): Assembly Order, Order Group, Parent Order, Order Item, To Plant, Reservation, Reservation Item, Plan Generate Date, Plan Generate Time, Production Month, Line/Shop, Sequence, Model, Model Description, Production Date M, ProductionTime M, Ref Order, Parent, Parent Description, Parent Quantity, Delivered Quantity, Parent Base Unit, Parent MRP Controller, Parent MRP Controller Name, Parent Delivery Type, Parent Usage Date, Parent Usage Time, Material Group, Material Group Description, MRP Controller, MRP Controller Description, Ref. Direction Sheet No., Delivery Type, Delivery Type Descripton, Supplier, Supplier Name, Controller Code, Controller Name, From Plant, Plant Description, From Sloc, Sloc Description, From Storage Bin, Subcontract Vendor, Subcontract Name, Original Requirement Qty., Production Unit of Measure, Qty/Per, Subcontract Qty, Req Deducted Subcon stock, Rounded Req Qty, On-hand Qty., T0 Date, T0 Time, T1 Date, T1 Time, T8 Date, T8 Time, STO Number, STO Item, STO Quantity, STO Unit, Return Item, Return Unit, Return Quantity, From Plant2, From Plant Description, From Storage Location, From Storage Location Description, To Plant2, To Plant Description, To Storage Location, To Storage Location Description, Queue, Queue Running, Update by Confirm Supply STO, New Rounded Requirement Qty, Overall Status, Error Message ID, Error Massage, STO GI Qty, STO Return Qty, Production Lot Qty, STO Created Date, STO Created Time, Created By, Created on (Time Stamp), Program ID, Transaction Code, CreateDatabaseDatetime, ActualQty, ActualDate
+[2025-10-28 13:24:01] Key columns: ['Assembly Order', 'Order Group', 'Parent Order', 'Order Item', 'To Plant', 'Reservation', 'Reservation Item']
+[2025-10-28 13:24:01] Skip-update columns: ['ActualQty', 'ActualDate']
+[2025-10-28 13:24:01] FTP queue: STO_negative_qty.xlsx, STO_negative_qty_file_error.xlsx, STO_Template01.xlsx, STO_TP2.xlsx, STO_TP3.xlsx
+[2025-10-28 13:24:05] Processing file: STO_negative_qty.xlsx
+[2025-10-28 13:24:06] UPSERT 2 rows → dbo.STOPlan; archived as STO_negative_qty_20251028_132406.xlsx
+[2025-10-28 13:24:06] FTP moved to backup: STO_negative_qty_20251028_132406.xlsx
+[2025-10-28 13:24:10] Processing file: STO_negative_qty_file_error.xlsx
+[2025-10-28 13:24:10] Read Excel error: Worksheet named 'Sheet1' not found
+[2025-10-28 13:24:15] FTP moved to error: STO_negative_qty_file_error_20251028_132415.xlsx
+[2025-10-28 13:24:20] Processing file: STO_Template01.xlsx
+[2025-10-28 13:24:40] UPSERT 21413 rows → dbo.STOPlan; archived as STO_Template01_20251028_132440.xlsx
+[2025-10-28 13:24:40] FTP moved to backup: STO_Template01_20251028_132440.xlsx
+[2025-10-28 13:24:44] Processing file: STO_TP2.xlsx
+[2025-10-28 13:24:45] UPSERT 8 rows → dbo.STOPlan; archived as STO_TP2_20251028_132445.xlsx
+[2025-10-28 13:24:45] FTP moved to backup: STO_TP2_20251028_132445.xlsx
+[2025-10-28 13:24:49] Processing file: STO_TP3.xlsx
+[2025-10-28 13:24:49] UPSERT 9 rows → dbo.STOPlan; archived as STO_TP3_20251028_132449.xlsx
+[2025-10-28 13:24:49] FTP moved to backup: STO_TP3_20251028_132449.xlsx
